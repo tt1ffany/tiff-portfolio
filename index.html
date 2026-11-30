@@ -5,9 +5,90 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>tiff-portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for social icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
   </head>
   <body>
-    <div id="app"></div>
+    <header id="top">
+      <nav class="navbar">
+        <div class="nav-left">
+          <a href="#top" class="nav-name">tiffany trinh</a>
+
+          <div class="social-links">
+            <a href="tiffanytrinh6@gmail.com" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a
+              href="https://github.com/tt1ffany"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              href="https://linkedin.com/in/tiffanytrinhh"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-right">
+          <a href="#about">about</a>
+          <a href="#experience">experience</a>
+          <a href="#projects">projects</a>
+          <a href="#contact">contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="hero-text">
+          <h1>hi, i'm Tiffany</h1>
+          <p>welcome to my pond</p>
+        </div>
+        
+        <a type="button" class="explore" aria-pressed="false" href="#projects">
+          explore my projects ↓
+        </a>
+
+        <button type="button" class="feed" aria-pressed="false">
+          feed the koi
+        </button>
+      </section>
+
+      <section id="about">
+        <h1>about me</h1>
+      </section>
+
+      <section id="experience">
+        <h1>experience</h1>
+      </section>
+
+      <section id="projects">
+        <h1>projects</h1>
+      </section>
+    </main>
+
+    <footer id="contact"></footer>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
